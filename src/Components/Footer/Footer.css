@@ -1,0 +1,130 @@
+.footer {
+    width: 100%;
+    background: var(--bg-secondary);
+    border-top: 1px solid var(--glass-border);
+    padding: 60px 0 20px;
+    margin-top: 80px;
+    box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.02);
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.footer-left {
+    flex-basis: 35%;
+}
+
+.footer-logo {
+    width: 140px;
+    height: auto;
+    filter: none;
+    margin-bottom: 16px;
+}
+
+.footer-tagline {
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer-center {
+    flex-basis: 25%;
+}
+
+.footer-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-links li a {
+    color: var(--text-muted);
+    font-size: 14.5px;
+    transition: var(--transition-smooth);
+}
+
+.footer-links li a:hover {
+    color: var(--primary);
+    padding-left: 4px;
+}
+
+.footer-right {
+    flex-basis: 30%;
+}
+
+.footer-community-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-main);
+    margin-bottom: 16px;
+}
+
+.footer-social-icons {
+    display: flex;
+    gap: 16px;
+}
+
+.footer-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    transition: var(--transition-smooth);
+    border: 1px solid transparent;
+}
+
+.footer-icon.whatsapp {
+    background: rgba(37, 211, 102, 0.08);
+    border-color: rgba(37, 211, 102, 0.15);
+}
+
+.footer-icon.whatsapp:hover {
+    background: rgba(37, 211, 102, 0.15);
+    border-color: rgba(37, 211, 102, 0.35);
+    transform: translateY(-2px);
+}
+
+.footer-icon.youtube {
+    background: rgba(239, 68, 68, 0.08);
+    border-color: rgba(239, 68, 68, 0.15);
+}
+
+.footer-icon.youtube:hover {
+    background: rgba(239, 68, 68, 0.15);
+    border-color: rgba(239, 68, 68, 0.35);
+    transform: translateY(-2px);
+}
+
+.footer-bottom {
+    width: 90%;
+    margin: 40px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: var(--text-muted);
+    font-size: 13.5px;
+}
+
+/* Responsive Footer */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .footer-left, .footer-center, .footer-right {
+        flex-basis: 100%;
+    }
+}

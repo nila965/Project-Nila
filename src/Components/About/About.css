@@ -1,0 +1,147 @@
+.about-section {
+    width: 90%;
+    margin: 100px auto;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.about-left {
+    flex-basis: 45%;
+}
+
+.about-right {
+    flex-basis: 50%;
+}
+
+.about-image-card {
+    position: relative;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    border: 1px solid var(--glass-border);
+}
+
+.about-image-card::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(79, 70, 229, 0.1) 0%, transparent 70%);
+}
+
+.about-image {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.play-icon-pulse-wrapper {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 5;
+}
+
+.play-icon {
+    width: 65px;
+    height: 65px;
+    position: relative;
+    z-index: 10;
+    transition: var(--transition-smooth);
+}
+
+.play-icon:hover {
+    transform: scale(1.1);
+}
+
+/* Ripple animations */
+.pulse-ring {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border: 2px solid var(--primary);
+    border-radius: 50%;
+    opacity: 0;
+    animation: pulse-ring-animation 3s infinite cubic-bezier(0.215, 0.61, 0.355, 1);
+}
+
+.ring-2 {
+    animation-delay: 1.5s;
+}
+
+@keyframes pulse-ring-animation {
+    0% {
+        transform: scale(0.6);
+        opacity: 0;
+    }
+    50% {
+        opacity: 0.6;
+    }
+    100% {
+        transform: scale(1.4);
+        opacity: 0;
+    }
+}
+
+.about-subtitle {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--primary);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    display: inline-block;
+    margin-bottom: 12px;
+}
+
+.about-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 38px;
+    font-weight: 700;
+    color: var(--text-main);
+    line-height: 1.25;
+    margin-bottom: 24px;
+}
+
+.about-para {
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .about-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .about-left, .about-right {
+        flex-basis: 100%;
+        width: 100%;
+    }
+
+    .about-image-card {
+        max-width: 500px;
+        margin: 0 auto;
+    }
+
+    .about-title {
+        font-size: 30px;
+    }
+}

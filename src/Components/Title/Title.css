@@ -1,0 +1,28 @@
+.title {
+    text-align: center;
+    margin: 80px 0 40px;
+}
+
+.title p {
+    font-family: 'Space Grotesk', sans-serif;
+    color: var(--primary);
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.title h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--text-main);
+    letter-spacing: -0.5px;
+}
+
+@media (max-width: 600px) {
+    .title h2 {
+        font-size: 28px;
+    }
+}

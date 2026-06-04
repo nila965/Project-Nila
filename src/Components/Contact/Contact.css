@@ -1,0 +1,306 @@
+.contact-section {
+    width: 90%;
+    margin: 100px auto;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 60px;
+}
+
+.contact-left {
+    flex-basis: 45%;
+}
+
+.contact-right {
+    flex-basis: 50%;
+}
+
+.contact-subtitle {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--primary);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    display: inline-block;
+    margin-bottom: 12px;
+}
+
+.contact-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 38px;
+    font-weight: 700;
+    color: var(--text-main);
+    line-height: 1.25;
+    margin-bottom: 24px;
+}
+
+.contact-description {
+    color: var(--text-muted);
+    font-size: 15.5px;
+    line-height: 1.7;
+    margin-bottom: 40px;
+}
+
+.contact-info-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.info-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: var(--bg-secondary);
+    border: 1px solid var(--glass-border);
+    padding: 20px 24px;
+    border-radius: 16px;
+    transition: var(--transition-smooth);
+}
+
+.info-card:hover {
+    transform: translateX(6px);
+    border-color: rgba(79, 70, 229, 0.25);
+    box-shadow: 0 10px 20px rgba(79, 70, 229, 0.05);
+}
+
+.info-icon-bg {
+    width: 50px;
+    height: 50px;
+    background: rgba(79, 70, 229, 0.08);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition-smooth);
+}
+
+.info-card:hover .info-icon-bg {
+    background: rgba(79, 70, 229, 0.15);
+    transform: scale(1.05);
+}
+
+.info-icon {
+    font-size: 22px;
+}
+
+.info-text h4 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 16px;
+    color: var(--text-main);
+    margin-bottom: 4px;
+}
+
+.info-text p {
+    font-size: 14.5px;
+    color: var(--text-muted);
+}
+
+.info-text p a {
+    transition: var(--transition-smooth);
+}
+
+.info-text p a:hover {
+    color: var(--secondary);
+}
+
+/* Right Side - Form Card */
+.contact-form-card {
+    background: var(--bg-secondary);
+    border: 1px solid var(--glass-border);
+    border-radius: 24px;
+    padding: 40px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+    position: relative;
+}
+
+.contact-form-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.input-group {
+    position: relative;
+    width: 100%;
+}
+
+.contact-form-card input,
+.contact-form-card select,
+.contact-form-card textarea {
+    width: 100%;
+    padding: 14px 20px;
+    background: rgba(255, 255, 255, 0.85);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    outline: none;
+    font-size: 14.5px;
+    color: var(--text-main);
+    transition: var(--transition-smooth);
+}
+
+.contact-form-card select option {
+    background: var(--bg-secondary);
+    color: var(--text-main);
+}
+
+.contact-form-card textarea {
+    resize: none;
+}
+
+/* Input Focus Glow */
+.contact-form-card input:focus,
+.contact-form-card select:focus,
+.contact-form-card textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+    background: rgba(255, 255, 255, 1);
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 15px 30px;
+    margin-top: 10px;
+}
+
+.submit-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.form-feedback {
+    margin-top: 20px;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    text-align: center;
+    border: 1px solid transparent;
+}
+
+.form-feedback.success {
+    background: rgba(16, 185, 129, 0.1);
+    color: #10b981;
+    border-color: rgba(16, 185, 129, 0.2);
+}
+
+.form-feedback.loading {
+    background: rgba(6, 182, 212, 0.1);
+    color: var(--secondary);
+    border-color: rgba(6, 182, 212, 0.2);
+}
+
+.form-notes {
+    margin-top: 25px;
+    padding: 16px;
+    background: rgba(79, 70, 229, 0.03);
+    border: 1px dashed rgba(79, 70, 229, 0.2);
+    border-radius: 12px;
+    font-size: 13px;
+    color: var(--text-muted);
+    line-height: 1.6;
+    text-align: left;
+}
+
+.form-notes p {
+    margin-bottom: 8px;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    text-align: left;
+}
+
+.form-notes p:last-child {
+    margin-bottom: 0;
+}
+
+.form-notes strong {
+    color: var(--text-main);
+}
+
+/* Social Icon Colors */
+.whatsapp-bg {
+    background: rgba(37, 211, 102, 0.08) !important;
+    border: 1px solid rgba(37, 211, 102, 0.15) !important;
+}
+
+.whatsapp-bg .info-icon {
+    filter: none;
+}
+
+.whatsapp-card:hover {
+    border-color: rgba(37, 211, 102, 0.35) !important;
+    box-shadow: 0 10px 20px rgba(37, 211, 102, 0.05) !important;
+}
+
+.whatsapp-card:hover .whatsapp-bg {
+    background: rgba(37, 211, 102, 0.15) !important;
+}
+
+.youtube-bg {
+    background: rgba(239, 68, 68, 0.08) !important;
+    border: 1px solid rgba(239, 68, 68, 0.15) !important;
+}
+
+.youtube-card:hover {
+    border-color: rgba(239, 68, 68, 0.35) !important;
+    box-shadow: 0 10px 20px rgba(239, 68, 68, 0.05) !important;
+}
+
+.youtube-card:hover .youtube-bg {
+    background: rgba(239, 68, 68, 0.15) !important;
+}
+
+.info-text p a[target="_blank"] {
+    font-weight: 600;
+}
+
+.whatsapp-card a {
+    color: #25d366 !important;
+}
+
+.youtube-card a {
+    color: #ef4444 !important;
+}
+
+/* Responsive Form styling */
+@media (max-width: 900px) {
+    .contact-container {
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .contact-left, .contact-right {
+        flex-basis: 100%;
+        width: 100%;
+    }
+
+    .contact-form-card {
+        padding: 30px;
+    }
+}
+
+@media (max-width: 600px) {
+    .form-grid-2 {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .contact-form-card {
+        padding: 24px 20px;
+    }
+
+    .contact-title {
+        font-size: 30px;
+    }
+}
